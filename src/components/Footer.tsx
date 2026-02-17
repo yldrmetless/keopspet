@@ -13,14 +13,11 @@ const footerLinks = {
         { name: "Diğer Bakımlar", href: "#hizmetler" },
     ],
     kurumsal: [
-        { name: "Hakkımızda", href: "#" },
-        { name: "Ekibimiz", href: "#" },
-        { name: "Kariyer", href: "#" },
+        { name: "Hakkımızda", href: "#hakkimizda" },
     ],
     iletisim: [
         { name: "Sosyal Medya", href: "#" },
-        { name: "Alt Üstüğü Butiken", href: "#" },
-        { name: "info@keops.com", href: "mailto:info@keops.com" },
+        { name: "berkezama@gmail.com", href: "berkezama@gmail.com" },
     ],
 };
 
@@ -119,14 +116,7 @@ export function Footer() {
                     {/* Social Media Icons */}
                     <div className="flex items-center gap-4">
                         <Link
-                            href="#"
-                            className="text-muted-foreground transition-colors hover:text-[#076166]"
-                            aria-label="Facebook"
-                        >
-                            <Facebook className="h-5 w-5" />
-                        </Link>
-                        <Link
-                            href="#"
+                            href="https://www.instagram.com/keopspetkuafor_/"
                             className="text-muted-foreground transition-colors hover:text-[#076166]"
                             aria-label="Instagram"
                         >

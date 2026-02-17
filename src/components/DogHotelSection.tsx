@@ -64,10 +64,6 @@ export function DogHotelSection() {
                         <div className="space-y-3">
                             <div className="flex items-center gap-2 text-sm text-muted-foreground">
                                 <CheckCircle className="h-4 w-4 text-[#076166]" />
-                                <span>7/24 veteriner desteği</span>
-                            </div>
-                            <div className="flex items-center gap-2 text-sm text-muted-foreground">
-                                <CheckCircle className="h-4 w-4 text-[#076166]" />
                                 <span>Canlı kamera izleme</span>
                             </div>
                             <div className="flex items-center gap-2 text-sm text-muted-foreground">
